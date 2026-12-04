@@ -1,0 +1,8 @@
+{
+  "name": "Barangay Alabang BPMS",
+  "description": "Barangay Alabang Profiling \u0026 Management System (BPMS)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
